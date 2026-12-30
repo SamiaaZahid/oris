@@ -23,12 +23,12 @@ export function IntroPreloader({
         }
         return prev + 1;
       });
-    }, 250);
+    }, 150);
 
     const finishTimer = setTimeout(() => {
       setExiting(true);
       setTimeout(onComplete, 550);
-    }, 5000);
+    }, 3000);
 
     return () => {
       clearInterval(interval);

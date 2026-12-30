@@ -147,7 +147,7 @@ export function RoleSelectionHome({
             className="inline-flex items-center gap-2 rounded-full bg-white dark:bg-[#203746] px-4 py-2 text-xs font-medium text-[#203746] dark:text-[#E1EAEB] hover:bg-[#35586A] hover:text-[#E1EAEB] transition-colors cursor-pointer"
           >
             <RotateCcw className="h-3.5 w-3.5" />
-            Replay 5s intro
+            Replay 3s intro
           </button>
         </motion.section>
 
