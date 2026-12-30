@@ -81,9 +81,8 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="mt-8 flex flex-col items-start justify-between gap-3 border-t border-[#A3BBC4]/40 dark:border-[#35586A] pt-6 text-xs text-[#35586A] dark:text-[#A3BBC4] sm:flex-row sm:items-center">
+        <div className="mt-8 border-t border-[#A3BBC4]/40 dark:border-[#35586A] pt-6 text-xs text-[#35586A] dark:text-[#A3BBC4]">
           <p className="font-mono">© {new Date().getFullYear()} Oris. All rights reserved.</p>
-          <p className="font-mono">Test-mode billing &middot; Monochromatic Steel-Blue System</p>
         </div>
       </div>
     </footer>
