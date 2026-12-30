@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --oris-bg: #e1eaeb;
+  --oris-surface: #ffffff;
+  --oris-surface-muted: #f3f7f7;
+  --oris-ink: #101c25;
+  --oris-ink-secondary: #203746;
+  --oris-ink-muted: #35586a;
+  --oris-accent: #63899a;
+  --oris-divider: #a3bbc4;
+}
+
+.dark {
+  --oris-bg: #101c25;
+  --oris-surface: #203746;
+  --oris-surface-muted: #35586a;
+  --oris-ink: #e1eaeb;
+  --oris-ink-secondary: #e1eaeb;
+  --oris-ink-muted: #a3bbc4;
+  --oris-accent: #63899a;
+  --oris-divider: #35586a;
+}
+
+@theme inline {
+  --font-serif: var(--font-instrument-serif), Georgia, serif;
+  --font-sans: var(--font-plus-jakarta), system-ui, -apple-system, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--oris-bg);
+  color: var(--oris-ink);
+  font-family: var(--font-sans);
+  transition: background-color 220ms ease, color 220ms ease;
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #a3bbc4;
+  border-radius: 9999px;
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  background: #35586a;
+}
